@@ -1,11 +1,7 @@
 #Building#
 
-To generate cpp or py files from thrift : 
-`thrift -r --gen cpp psychic.thrift`
-It'll create gen-cpp / gen-py. I copy gen-py/psychic to the root folder to be able to import it easily.
-
-To build the cpp code, remove the skeleton.cpp file created by thrift : 
-`g++ *.cpp -std=c++11 -lthrift -o ../../quantizor_server`
+To build the cpp code in server : 
+`g++ *.cpp -std=c++11 -lthrift -o ../quantizor_server`
 Make sure you have the thrift libraries installed. In python too (pip install thrift).
 
 #Using the server / client#
